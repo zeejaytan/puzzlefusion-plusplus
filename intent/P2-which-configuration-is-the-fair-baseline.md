@@ -3,6 +3,12 @@
 **Status:** open · **Blocked by:** none · **Effort:** a decision, not a run
 **Feeds:** [`../../intent/U7`](../../intent/U7-what-is-being-compared.md)
 
+## Where it stands
+
+2026-12-26: for the worn pottery test set (pr-workspace U21, `preregistration.md` at `b692224`) the baseline is
+the **denoiser-only** configuration, because the authors' FAQ recommends it for other people's data and the matching step assumes no
+missing fragments. The oracle arm is not run there. Still open for the older comparison tables.
+
 ## Why it matters
 
 PF++ has been evaluated in two configurations, and the comparison table carries both:
