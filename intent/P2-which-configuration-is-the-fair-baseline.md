@@ -5,9 +5,9 @@
 
 ## Where it stands
 
-2026-12-26: for the worn pottery test set (pr-workspace U21, `preregistration.md` at `b692224`) the baseline is
-the **denoiser-only** configuration, because the authors' FAQ recommends it for other people's data and the matching step assumes no
-missing fragments. The oracle arm is not run there. Still open for the older comparison tables.
+2026-12-26: PF++ is no longer run on the worn pottery test set (pr-workspace U21, `preregistration.md` amended at `9d52299`): the
+conservator put Sherd Fit in its place. So nothing there settles this question; it stays open for the older comparison tables.
+The authors' FAQ recommends denoiser-only for other people's data, which still speaks for that configuration.
 
 ## Why it matters
 
